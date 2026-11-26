@@ -1,0 +1,55 @@
+order 3^3: groups=5 abelian=3 abelian anomalies=0 violating=0
+order 3^4: groups=15 abelian=5 abelian anomalies=0 violating=0
+order 3^5: groups=67 abelian=7 abelian anomalies=0 violating=4
+   #27 N=4 m_min=5 R=31/4 worst[|C|,c,central]=[ 3, 30, true ] |K|=1215
+   #29 N=4 m_min=5 R=31/4 worst[|C|,c,central]=[ 3, 30, true ] |K|=1215
+   #54 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=1701
+   #59 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=1701
+order 3^6: groups=504 abelian=11 abelian anomalies=0 violating=40
+   #39 N=13 m_min=7 R=16 worst[|C|,c,central]=[ 3, 63, true ] |K|=5103
+   #42 N=13 m_min=7 R=16 worst[|C|,c,central]=[ 3, 63, true ] |K|=5103
+   #43 N=13 m_min=7 R=16 worst[|C|,c,central]=[ 3, 63, true ] |K|=5103
+   #46 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #47 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #50 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #51 N=13 m_min=7 R=55/4 worst[|C|,c,central]=[ 3, 54, true ] |K|=5103
+   #53 N=13 m_min=7 R=55/4 worst[|C|,c,central]=[ 3, 54, true ] |K|=5103
+   #54 N=13 m_min=7 R=41/2 worst[|C|,c,central]=[ 3, 81, true ] |K|=5103
+   #55 N=13 m_min=7 R=55/4 worst[|C|,c,central]=[ 3, 54, true ] |K|=5103
+   #79 N=13 m_min=7 R=41/2 worst[|C|,c,central]=[ 3, 81, true ] |K|=5103
+   #81 N=13 m_min=7 R=55/4 worst[|C|,c,central]=[ 3, 54, true ] |K|=5103
+   #85 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #88 N=13 m_min=7 R=55/4 worst[|C|,c,central]=[ 3, 54, true ] |K|=5103
+   #89 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #96 N=4 m_min=5 R=85/4 worst[|C|,c,central]=[ 3, 84, true ] |K|=3645
+   #101 N=4 m_min=5 R=85/4 worst[|C|,c,central]=[ 3, 84, true ] |K|=3645
+   #148 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #178 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #186 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #209 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #215 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #234 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #279 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #283 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #293 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #298 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #304 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #318 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #347 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #351 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #359 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #362 N=13 m_min=7 R=37/4 worst[|C|,c,central]=[ 3, 36, true ] |K|=5103
+   #396 N=13 m_min=7 R=91/4 worst[|C|,c,central]=[ 3, 90, true ] |K|=5103
+   #400 N=13 m_min=7 R=91/4 worst[|C|,c,central]=[ 3, 90, true ] |K|=5103
+   #403 N=13 m_min=7 R=91/4 worst[|C|,c,central]=[ 3, 90, true ] |K|=5103
+   #407 N=13 m_min=7 R=91/4 worst[|C|,c,central]=[ 3, 90, true ] |K|=5103
+   #482 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #487 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+   #493 N=40 m_min=23 R=109/4 worst[|C|,c,central]=[ 3, 108, true ] |K|=16767
+order 5^3: groups=5 abelian=3 abelian anomalies=0 violating=0
+order 5^4: groups=15 abelian=5 abelian anomalies=0 violating=0
+order 7^3: groups=5 abelian=3 abelian anomalies=0 violating=0
+order 7^4: groups=15 abelian=5 abelian anomalies=0 violating=0
+order 11^3: groups=5 abelian=3 abelian anomalies=0 violating=0
+order 13^3: groups=5 abelian=3 abelian anomalies=0 violating=0
+order 5^5: groups=77 abelian=7 abelian anomalies=0 violating=0
