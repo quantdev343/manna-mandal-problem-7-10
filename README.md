@@ -62,7 +62,7 @@ Everything is in [`gap/`](gap/), written for GAP 4 with its standard SmallGroups
 
 | File | What it does |
 |---|---|
-| `hh.g` | Library. Implements $N_p$ and $c_P(C)$ literally. A cyclic $p$-group $D$ has the unique maximal subgroup $\langle d^p\rangle$, so $c_P(C) = \#\{y\in P : \langle y^p\rangle = C\}/\varphi(p\lvert C\rvert)$. The code checks that this quotient is an integer. |
+| `hh.g` | Library. Implements $N_p$ and $c_P(C)$ literally. A cyclic $p$-group $D$ has the unique maximal subgroup $\langle d^p\rangle$, so $c_P(C) = \operatorname{card}\lbrace y\in P : \langle y^p\rangle = C \rbrace /\varphi(p\lvert C\rvert)$. The code checks that this quotient is an integer. |
 | `hh_example.g` | The counterexample, checked by two independent methods: `hh.g`, and an explicit list of all cyclic subgroups with `IsSubgroup` containment counts. It also builds $K = P\times C_5$, re-extracts the Sylow 3-subgroup, and repeats the count for $\mathrm{SmallGroup}(243,29)$. Output: `hh_example.out`. |
 | `hh_scan.g` | Scans all groups of order $3^3$–$3^6$, $5^3$–$5^5$, $7^3$, $7^4$, $11^3$ and $13^3$ for an admissible $m$ (odd, coprime to $p$) with (H1) true and (H2) false. As a sanity check, it confirms that no abelian group violates, matching Corollary 7.8(iii). Output: `hh_scan.out`. |
 
